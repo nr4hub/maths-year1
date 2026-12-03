@@ -1,0 +1,27 @@
+MATHS YEAR 1 - INTERACTIVE SITE  (violet "graph paper" theme)
+===========================================================
+Nothing to install. Nothing to build. These are plain HTML files.
+
+TRY IT     Double-click  index.html
+PUBLISH    Put this folder in your GitHub repo and push - Vercel serves it over https automatically.
+           (Any other static host works too: upload the whole folder.)
+
+PAGES      index.html - matrices.html - differentiation.html - probability.html - my-notes.html
+           Your original lessons, calculators, quizzes, sample tests and Sinhala panels are all kept.
+
+NEW        Same sidebar, search and mobile menu as the other sites, plus:
+           progress ticks - formula flashcards (this topic + all topics) - search across topics (Ctrl K)
+           bookmarks - highlights and notes - "Retry missed" for the practice quiz
+           self-marked scoring for the sample test - exam countdown - study streak
+           reading settings - keyboard shortcuts (press ?) - revision sheet - offline / Install app
+
+EDIT TEXT  Open any .html page in Notepad / VS Code, change the words, save.
+COLOURS    Open assets/css/app.min.css, search for  --gold:#a78bfa;--copper:#f472b6  and replace the two codes.
+AFTER EDITS  Open sw.js and raise the number (maths-v1 -> maths-v2) so phones that saved the site get your changes.
+
+GOOD TO KNOW
+  - Double-click works for everything except offline mode and Install app (those need https).
+  - Files ending in .min.css / .min.js are generated site code - leave them alone except for the colour tip.
+  - assets/js/search-index.js and maths-data.js are saved copies of lesson text used by search and flashcards;
+    after big text edits they still show the old wording (harmless - ask for a refresh any time).
+  - .htaccess, _headers and vercel.json are optional speed settings for hosts - ignore them if unsure.
